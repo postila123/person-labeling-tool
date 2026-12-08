@@ -1,0 +1,89 @@
+PERSON LABELING TOOL - WINDOWS GUIDE
+====================================
+
+You do NOT need Python or anything else. Windows 10 or 11 (64-bit) is enough.
+
+
+1) INSTALL (one time, about 2 minutes)
+--------------------------------------
+1. Copy "Person Labeling Tool-windows.zip" to your PC (USB stick, Google Drive or email).
+2. Right-click the zip  ->  "Extract All..."  ->  choose a place, for example
+   C:\Users\<your name>\Documents  ->  click "Extract".
+   IMPORTANT: always extract. Do not run the app from inside the zip.
+3. Open the extracted folder "Person Labeling Tool".
+4. Right-click "Person Labeling Tool.exe"  ->  "Show more options" (Windows 11)
+   ->  "Send to"  ->  "Desktop (create shortcut)".
+   You now have an icon on your Desktop.
+
+Do not move or delete the other files in that folder. The .exe needs them.
+
+
+2) OPEN THE APP
+---------------
+1. Double-click "Person Labeling Tool" on your Desktop.
+2. FIRST TIME ONLY - if a blue window says "Windows protected your PC":
+   click "More info"  ->  click "Run anyway".
+   (This appears because the app is new, not because something is wrong.)
+3. The start screen opens.
+
+
+3) CHOOSE THE WORKSPACE FOLDER
+------------------------------
+The workspace is the folder that holds the images and saves your labels.
+Your admin tells you which folder to use (often a shared Google Drive folder).
+
+1. Click "Choose..." next to "Workspace folder".
+2. Go to the folder your admin gave you and click "Select Folder".
+   The app remembers it next time.
+
+ADMIN ONLY - adding images:
+  Click "Admin"  ->  "Import images..."  ->  select the folder that contains
+  the images  ->  "Select Folder". The image files themselves look hidden
+  in this window; that is normal - you choose the folder, not the files.
+
+
+4) LABEL YOUR 100 IMAGES
+------------------------
+1. Type your name in "Your name"  ->  click "Start labeling".
+   You get 100 images. Use the SAME name every time to continue your batch.
+2. For each person in the image:
+     a. Drag a box around the whole body.
+     b. Press X, then drag a box around the face.
+     c. Press a key for each of the three questions:
+          Gender:   M male   F female   O other   U can't tell
+          Age:      1 child (0-12)   2 teen (13-19)   3 young adult (20-35)
+                    4 adult (36-55)  5 senior (55+)   6 can't tell
+          Eyes:     T toward camera/screen   A away   C can't tell
+   You can also click the choices on the right side instead of using keys.
+3. Nobody in the image? Press N.
+4. Press the Right arrow for the next image, the Left arrow to go back.
+
+Everything saves automatically. You can close the app at any time.
+
+Useful:
+  Click a box ............ select that person
+  Drag inside selected ... move the box
+  Drag its edge .......... resize the box
+  Delete key ............. delete the selected person
+  + / - .................. zoom in / out (or mouse wheel)
+  0 ...................... show the whole image
+  Right-click and drag ... move around when zoomed in
+  "Go to next unfinished"  jump to an image that still needs work
+
+A person in RED in the list still needs something (it says what).
+The bar at the top shows how many of your 100 images are done.
+
+
+5) WHEN YOU FINISH
+------------------
+When all 100 are done, the app asks if you want another batch.
+Tell your admin you are finished.
+
+
+PROBLEMS?
+---------
+- "Windows protected your PC": click "More info" -> "Run anyway".
+- The app does not open: make sure you extracted the zip (step 1.2) and
+  are not running it from inside the zip.
+- Antivirus blocks it: allow "Person Labeling Tool.exe" in your antivirus.
+- "No images": the workspace folder is wrong or empty - ask your admin.

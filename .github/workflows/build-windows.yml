@@ -25,6 +25,9 @@ jobs:
           Start-Sleep -Seconds 10
           if ($p.HasExited) { Write-Error "App exited early (code $($p.ExitCode))"; exit 1 }
           Stop-Process -Id $p.Id
+      - name: Add the guide
+        shell: pwsh
+        run: Copy-Item WINDOWS-GUIDE.txt "dist\Person Labeling Tool\HOW TO USE - READ ME.txt"
       - uses: actions/upload-artifact@v4
         with:
           name: Person-Labeling-Tool-windows
