@@ -1,0 +1,31 @@
+name: Build Windows app
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install -r requirements.txt -r requirements-build.txt
+      - name: Build .exe
+        run: pyinstaller --noconfirm --clean --windowed --name "Person Labeling Tool" --distpath dist --workpath build --specpath build app.py
+      - name: Check the app starts
+        shell: pwsh
+        run: |
+          $env:QT_QPA_PLATFORM = "offscreen"
+          $p = Start-Process -FilePath "dist\Person Labeling Tool\Person Labeling Tool.exe" -PassThru
+          Start-Sleep -Seconds 10
+          if ($p.HasExited) { Write-Error "App exited early (code $($p.ExitCode))"; exit 1 }
+          Stop-Process -Id $p.Id
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Person-Labeling-Tool-windows
+          path: dist/Person Labeling Tool/
